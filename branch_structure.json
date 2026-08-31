@@ -1,0 +1,21 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-1114-feat-backend-rate-limiting-prevent-api-abuse",
+    "main",
+    "origin",
+    "solver/issue-1114-127-a0"
+  ],
+  "parent": {
+    "feat/issue-1114-feat-backend-rate-limiting-prevent-api-abuse": "main",
+    "main": null,
+    "origin": "main",
+    "solver/issue-1114-127-a0": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-1114-feat-backend-rate-limiting-prevent-api-abuse",
+    "origin",
+    "solver/issue-1114-127-a0"
+  ]
+}
